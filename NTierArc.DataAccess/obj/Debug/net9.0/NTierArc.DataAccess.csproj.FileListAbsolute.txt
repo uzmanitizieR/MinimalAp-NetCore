@@ -1,0 +1,17 @@
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.DataAccess.deps.json
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.DataAccess.runtimeconfig.json
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.DataAccess.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.DataAccess.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.Entity.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\bin\Debug\net9.0\NTierArc.Entity.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.0518CFA6.Up2Date
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\refint\NTierArc.DataAccess.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\NTierArc.DataAccess.genruntimeconfig.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.DataAccess\obj\Debug\net9.0\ref\NTierArc.DataAccess.dll

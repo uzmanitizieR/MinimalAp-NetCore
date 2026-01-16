@@ -1,0 +1,17 @@
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.Business.deps.json
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.Business.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.Business.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.DataAccess.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.Entity.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.DataAccess.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\bin\Debug\net9.0\NTierArc.Entity.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.4C5D7DD9.Up2Date
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\refint\NTierArc.Business.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\NTierArc.Business.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Business\obj\Debug\net9.0\ref\NTierArc.Business.dll

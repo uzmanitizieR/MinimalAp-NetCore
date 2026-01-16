@@ -1,0 +1,6 @@
+@NTierArc.WebAPI_HostAddress = http://localhost:5148
+
+GET {{NTierArc.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

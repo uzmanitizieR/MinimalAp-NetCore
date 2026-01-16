@@ -1,0 +1,11 @@
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\bin\Debug\net9.0\NTierArc.Entity.deps.json
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\bin\Debug\net9.0\NTierArc.Entity.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\bin\Debug\net9.0\NTierArc.Entity.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\refint\NTierArc.Entity.dll
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\NTierArc.Entity.pdb
+C:\Users\rapid\source\repos\NTierArc\NTierArc.Entity\obj\Debug\net9.0\ref\NTierArc.Entity.dll
